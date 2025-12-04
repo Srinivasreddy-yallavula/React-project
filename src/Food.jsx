@@ -8,6 +8,7 @@ function Food()
         <ul>
             <li>Apple</li>
             <li>Banana</li>
+            <li>Orange</li>
             <li>{food1}</li>
             <li>{food2.toUpperCase()}</li>
         </ul>
